@@ -1,4 +1,4 @@
-## CS639 Summer I 2019 Project: Yummy Cooking
+# CS639 Summer I 2019 Project: Yummy Cooking
 **Team Member: Danni Huang , Guanggeng Yang**
 
 
@@ -47,3 +47,5 @@ After going through few similar cooking apps, we found that they provide online 
 ### 5.What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
 We use android studio to develop the app. The min SDK19 and target SDK 28.
 
+# pics
+![Designs](https://github.com/younggg96/CS6392019/blob/master/YummyCookingproject/pen%20and%20paper%20design.png)
